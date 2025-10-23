@@ -1,0 +1,5 @@
+{
+  "name": "SpaceSparks: AI Virtual Staging",
+  "description": "An AI-powered virtual staging platform that enables users to upload images of empty rooms and automatically furnish or decorate them using Gemini. Select a style, add furniture, and transform your space in seconds.",
+  "requestFramePermissions": []
+}
